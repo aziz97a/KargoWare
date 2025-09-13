@@ -18,7 +18,7 @@ from datetime import datetime
 app = Flask(__name__)
 
 # Replace with your Google Maps API key
-GOOGLE_MAPS_API_KEY = "AIzaSyDdhf7WX0oCutBiD43YoPmPIzmolsnXq0c"
+GOOGLE_MAPS_API_KEY = "xxxx"
 
 # Cache for road networks
 road_network_cache = {}
